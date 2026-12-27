@@ -4,6 +4,14 @@ A real-time HTTP API load tester and bottleneck visualizer built with **Node.js*
 
 ---
 
+## Live Demo
+
+- **URL:** https://pulseload.onrender.com
+
+> **Note:** The hosted demo runs on Render's **free Docker tier** and may take **~1 minute to wake up** after a period of inactivity. Public demo limits are enforced (`MAX_VUS=50`, `MAX_DURATION_SEC=20s`, and `ALLOW_LOCAL_TARGETS=false`).
+
+---
+
 ## Architecture
 
 ```text
